@@ -1,1 +1,1 @@
-Welcome to the umk3plusplus wiki!
+[https://github.com/WoleM/umk3plusplus/wiki/Cheats](Cheat List)
